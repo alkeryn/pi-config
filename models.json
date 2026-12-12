@@ -1,0 +1,18 @@
+{
+  "providers": {
+    "llmrig": {
+      "baseUrl": "http://llmrig:5000/v1",
+      "api": "openai-completions",
+      "apiKey": "dummy",
+      "models": [
+        {
+          "id": "local",
+          "name": "llmrig local",
+          "input": ["text", "image"],
+          "contextWindow": 1048576,
+          "maxTokens": 32768
+        }
+      ]
+    }
+  }
+}
